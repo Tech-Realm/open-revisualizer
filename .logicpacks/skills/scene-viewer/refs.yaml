@@ -1,0 +1,7 @@
+code:
+  - id: viewer-entry
+    path: web/revisualizer.js
+    symbol: createRevisualizer
+    lines: [34, 38]
+    sha256: 7efd859095222cfaa7080df6df9471214265e1cf15d1abb444c0efd0a9456bf0
+    role: creates

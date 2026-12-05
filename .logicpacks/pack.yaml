@@ -1,0 +1,16 @@
+protocol: "1.1"
+kind: repo
+name: open-revisualizer
+summary: Browser viewer that drives through a real drive re-rendered as 3D Gaussian splats, with a car-style HUD. Static, no keys; demo scenes are fetched, not stored.
+repo:
+  url: "https://github.com/Tech-Realm/open-revisualizer"
+  default_branch: main
+run:
+  setup: "bash tools/fetch_assets.sh"
+  start: "python3 -m http.server ${PORT} --bind 127.0.0.1 --directory web"
+  port: 8080
+  health_url: "http://127.0.0.1:${PORT}/index.html"
+services: []
+skills: skills/
+rules: rules.yaml
+private_part: false

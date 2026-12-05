@@ -1,0 +1,20 @@
+version: 1
+protected:
+  - paths: ["web/scenes/av2-miami-turn/**"]
+    level: no-touch
+    why: Scene data derived from Argoverse 2 (CC BY-NC-SA 4.0). Regenerate it with train/, never hand-edit or relicense it.
+  - paths: ["gen/**"]
+    level: maintainer-review
+    why: Generative frames come from Difix3D+ (NVIDIA non-commercial licence).
+  - paths: ["web/vendor/**"]
+    level: maintainer-review
+    why: Vendored three.js and Spark builds; upgrade them deliberately.
+forbidden:
+  - name: no-third-party-logos
+    regex: "(?i)tesla[-_ ]?logo"
+    level: failure
+    why: No car-maker logos or trademarks in the UI or media.
+limits: {max_files_changed: 60, max_lines: 3000}
+agents:
+  must_read: [scene-viewer]
+  ask_before: [adding new scene data, GPU spend]

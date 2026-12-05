@@ -1,0 +1,7 @@
+code:
+  - id: write-ply
+    path: tools/make_synthetic_scene.py
+    symbol: write_ply
+    lines: [36, 50]
+    sha256: f953c2b676d83b1352c710758e92b0d06267810015232f662c0dd4e3f02c96c4
+    role: exports-splat

@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+/out/
+# logicpacks:start
+.logicpacks/private/
+.logicpacks/.state/
+.lp-mock/
+.env.lp
+# logicpacks:end
+# fetched by tools/fetch_assets.sh (not stored in git)
+/web/scenes/av2-miami-turn/
+/web/scenes/synthetic/
+/web/assets/car.glb
